@@ -1,0 +1,6 @@
+{
+  "douban_demo": {
+    "file_name": "train.jsonl",
+    "formatting": "sharegpt"
+  }
+}
